@@ -1,5 +1,5 @@
 const CACHE_NAME =
-  "copa-comedor-v1";
+  "copa-comedor-v2";
 
 
 const ARCHIVOS_CACHE = [
